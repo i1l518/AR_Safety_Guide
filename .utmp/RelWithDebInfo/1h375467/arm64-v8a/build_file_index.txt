@@ -1,0 +1,2 @@
+C:\Users\junhy\Documents\unity\AR_Safety_Guide\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\junhy\Documents\unity\AR_Safety_Guide\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
